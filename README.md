@@ -4,6 +4,10 @@ API de tarefas em Spring Boot feita na trilha Elas Tech para treinar a persistê
 
 **Stack:** Java 21 · Spring Boot 3.5 · Spring Web · Spring Data JPA · H2 · JUnit 5
 
+## Demonstração
+
+![Demonstração da API](docs/demonstracao.gif)
+
 ## Como rodar
 
 ```powershell
